@@ -4,6 +4,10 @@ A simple **console-based Minesweeper game written in C++**.
 
 The game runs on a fixed **10×10 board** and includes random mine placement, recursive empty-cell expansion, score calculation, and win/loss detection.
 
+## Screenshot
+
+![Partially revealed 10 × 10 Minesweeper board with adjacent mine counts](docs/screenshot.webp)
+
 ## ✨ Features
 
 * C++ console application
